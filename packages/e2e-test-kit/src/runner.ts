@@ -223,7 +223,7 @@ export class ProjectRunner {
         errors.push(...compilation.errors);
         errors.push(...getErrors(compilation.children));
         return errors;
-      }, [] as webpack.WebpackError[]);
+      }, [] as Error[]);
     }
 
     return getErrors([this.stats!.compilation]);
@@ -234,7 +234,7 @@ export class ProjectRunner {
         warnings.push(...compilation.warnings);
         warnings.push(...getWarnings(compilation.children));
         return warnings;
-      }, [] as webpack.WebpackError[]);
+      }, [] as Error[]);
     }
 
     return getWarnings([this.stats!.compilation]);

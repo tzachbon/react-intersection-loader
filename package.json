@@ -49,5 +49,12 @@
     "source-map-loader": "^4.0.1",
     "ts-loader": "^9.4.2",
     "typescript": "^4.9.4"
+  },
+  "overrides": {
+    "css-what": "^8.1.0",
+    "serialize-javascript": "^7.1.5",
+    "@wixc3/resolve-directory-context": {
+      "minimatch": "^11.0.8"
+    }
   }
 }
