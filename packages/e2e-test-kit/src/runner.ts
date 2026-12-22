@@ -174,8 +174,7 @@ export class ProjectRunner {
       try {
         this.browser = await playwright.chromium.connectOverCDP(process.env.ENDPOINT_URL!, this.options.launchOptions);
       } catch {
-        const shouldShowBrowser =
-          this.options.launchOptions && (!this.options.launchOptions.headless || this.options.launchOptions.devtools);
+        const shouldShowBrowser = this.options.launchOptions && !this.options.launchOptions.headless;
 
         if (process.env.PLAYWRIGHT_SERVER && !shouldShowBrowser) {
           this.browser = await playwright.chromium.connect(process.env.PLAYWRIGHT_SERVER, this.options.launchOptions);
